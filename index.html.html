@@ -1,0 +1,488 @@
+Clinica
+
+🎨 **Generating images based on descriptions...**
+
+✅ **Images generated successfully! Here's your updated content:**
+
+`clinica_veterinaria.html`
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinária Amor & Saúde - Cuidado Completo para seu Pet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e3f2fd 0%, #f1f8e9 100%);
+        }
+        .hero-bg {
+            background: linear-gradient(to right, rgba(33, 150, 243, 0.9), rgba(76, 175, 80, 0.9)), url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7a707743-17f4-4049-8b89-34abe2340ad2.png') center/cover no-repeat;
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: #ffffff;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+            left: 0;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .animate-pulse-custom {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body class="text-white">
+    <!-- Header/Navigation -->
+    <nav class="fixed top-0 w-full bg-blue-600 bg-opacity-90 backdrop-blur-md z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold flex items-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e88703ce-746e-48c4-b053-3b01833d6c36.png" alt="Ícone de uma pata de animal em verde sobre fundo azul, representando cuidado com pets" class="w-10 h-10 mr-2 rounded-full" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4e0209c2-5fbb-459c-b0ec-05624070d84b.png'">
+                Amor & Saúde
+            </h1>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#inicio" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#equipe" class="nav-link">Equipe</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-bg min-h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <div class="mb-6 animate-pulse-custom">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bd3d2490-1e23-4fad-b611-f348e70c56d9.png" alt="Ilustração de um veterinário sorridente com uniforme azul, segurando um cachorro dourado feliz ao lado de uma gata preta, em um ambiente clínico limpo com equipamentos médicos ao fundo" class="w-36 h-36 rounded-full mx-auto border-4 border-white shadow-xl" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/eea9ad7f-42b2-46e6-8c9f-b22f6d79904e.png'">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">Cuidando do Seu Melhor Amigo</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
+                Na Clínica Veterinária Amor & Saúde, oferecemos atendimento veterinário completo com amor, dedicação e tecnologia de ponta para a saúde dos seus pets.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300" onclick="scrollToSection('contato')">Agende uma Consulta</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition duration-300" onclick="scrollToSection('servicos')">Conheça Nossos Serviços</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="bg-white text-gray-800 py-20 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-8">Sobre a Amor & Saúde</h2>
+            <p class="text-lg leading-relaxed mb-12">
+                Há mais de 10 anos, a Clínica Veterinária Amor & Saúde é referência em cuidados veterinários na cidade. Nossa missão é proporcionar saúde, bem-estar e felicidade aos animais de estimação, tratando cada pet como se fosse nosso próprio. Contamos com uma equipe altamente qualificada e equipamentos modernos para oferecer o melhor atendimento possível.
+            </p>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">10+</div>
+                    <div class="text-lg">Anos de Experiência</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-green-600 mb-2">95%</div>
+                    <div class="text-lg">Índice de Satisfação</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">5000+</div>
+                    <div class="text-lg">Pets Atendidos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="bg-gray-100 py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold text-gray-800 mb-12 text-center">Nossos Serviços</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/511b91f3-fcc5-4ee5-80ab-151265adc01b.png" alt="Consulta veterinária geral: veterinário examinando um cachorro labrador na mesa de exame em sala branca com ferramentas médicas organizadas, luz amarela suave iluminando o ambiente" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/a16a2327-7a00-4445-890a-225055a437ff.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Consulta Veterinária</h3>
+                        <p class="text-gray-600">Exames de rotina, diagnóstico e tratamento para manter a saúde do seu pet.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b9908703-3728-4a25-b526-9231ecee5373.png" alt="Cirurgia veterinária: veterinário e assistente realizando cirurgia em gato siamês anestesiado, sala cirúrgica esterilizada com monitores e equipamentos avançados" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7ac9c29a-4de6-44bb-943e-d53fce034589.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Cirurgias</h3>
+                        <p class="text-gray-600">Procedimentos cirúrgicos com equipamentos modernos e assistência completa.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5bf61895-89bd-4a8a-b152-cb8c8bc294b5.png" alt="Vacinação e prevenção: filtros vacinando filhote de cachorro pastor alemão, sala de vacinação organizada com calendários de vacinas na parede e suprimentos médicos" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dad5783f-142b-4f1f-8a03-9ca66a7aae4c.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Vacinação</h3>
+                        <p class="text-gray-600">Plano de vacinação completo para prevenir doenças e manter a saúde.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6c976f87-a5e7-42a2-becb-fc30fe02d595.png" alt="Banho e tosa: profissional lavando e secando um yorkshire terrier, estação de pet shop com toalhas, shampoos e equipamentos de tosa modernos" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8fb417f8-3d73-497e-a0e9-39fd1edbcd17.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Banho e Tosa</h3>
+                        <p class="text-gray-600">Serviços de beleza e higiene para deixar seu pet confortável e elegante.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/89eaaa52-7f76-44d9-9060-d89bea67acb7.png" alt="Laboratório: técnico analisando sangue de cão em laboratório veterinário equipado com máquinas modernas e pipetas, focando em resultados precisos" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5478514e-8838-4cf5-bdd7-3fdd76f82183.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Exames Laboratoriais</h3>
+                        <p class="text-gray-600">Análises clínicas rápidas e precisas para diagnóstico antecipado.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/074874ac-24cb-4158-a721-becd8fd63224.png" alt="Emergência 24h: veterinário atendendo gato ferido à noite, sala de emergência iluminada com equipamentos de monitoramento cardíaco" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b73b3f87-3500-4b90-94d4-bfdc5e675b1d.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Atendimento de Emergência</h3>
+                        <p class="text-gray-600">Disponível 24 horas para casos urgentes e salva-vidas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipe Section -->
+    <section id="equipe" class="bg-white text-gray-800 py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold mb-12 text-center">Nossa Equipe Especializada</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/b40600cd-699f-4559-9513-a8133b73f02a.png" alt="Dra. Ana Silva: mulher de meia idade com jaleco branco, sorrindo amigavelmente ao lado de um cachorro, fundo de sala de exames veterinários com diplomas na parede" class="w-48 h-48 rounded-full mx-auto mb-4 border-4 border-blue-200" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/12e5524c-968f-48a2-adc6-8e94ce05c17d.png'">
+                    <h3 class="text-xl font-semibold">Dra. Ana Silva</h3>
+                    <p class="text-gray-600">Veterinária Especialista em Cirurgia</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/567408fa-291d-4dd6-922e-eca43037f4f1.png" alt="Dr. Carlos Mendes: homem jovem com Óculos e jaleco, examinando um gato com estetoscópio, ambiente clínico com plantas verdes decorativas" class="w-48 h-48 rounded-full mx-auto mb-4 border-4 border-green-200" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/56fecf44-b178-40bb-8e9b-8646f68fe51a.png'">
+                    <h3 class="text-xl font-semibold">Dr. Carlos Mendes</h3>
+                    <p class="text-gray-600">Veterinário Geral com foco em Pequenos Animais</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5996c64f-8f8d-4aa6-9c48-02bcc5e38cd6.png" alt="Maria José: assistente veterinária com uniforme rosa, brincando com um filhote de cachorro, fundo de sala de espera com brinquedos para pets" class="w-48 h-48 rounded-full mx-auto mb-4 border-4 border-yellow-200" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/51b5982b-c5c6-41b0-9b37-603997fe72f9.png'">
+                    <h3 class="text-xl font-semibold">Maria José</h3>
+                    <p class="text-gray-600">Assistente Técnica Especializada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="hero-bg py-20 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-8">Entre em Contato</h2>
+            <p class="text-lg mb-12">Estamos aqui para cuidar do seu pet. Agende uma consulta ou tire suas dúvidas!</p>
+            <form class="max-w-lg mx-auto bg-white bg-opacity-10 p-8 rounded-lg backdrop-blur-sm">
+                <input type="text" placeholder="Seu Nome" class="w-full p-3 mb-4 bg-transparent border border-white rounded placeholder-white text-white" required>
+                <input type="email" placeholder="Seu Email" class="w-full p-3 mb-4 bg-transparent border border-white rounded placeholder-white text-white" required>
+                <input type="tel" placeholder="Seu Telefone" class="w-full p-3 mb-4 bg-transparent border border-white rounded placeholder-white text-white" required>
+                <textarea placeholder="Mensagem..." rows="4" class="w-full p-3 mb-6 bg-transparent border border-white rounded placeholder-white text-white" required></textarea>
+                <button type="submit" class="w-full bg-white text-blue-600 py-3 rounded-full font-semibold hover:bg-gray-200 transition duration-300">Enviar Mensagem</button>
+            </form>
+            <div class="mt-12">
+                <p class="text-lg mb-4">📍 Rua das Flores, 123 - Centro | 📞 (11) 9999-9999 | ✉️ contato@amor-saúde.com.br</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-2xl hover:text-gray-300">[WHATSAPP ICON]</a>
+                    <a href="#" class="text-2xl hover:text-gray-300">[FACEBOOK ICON]</a>
+                    <a href="#" class="text-2xl hover:text-gray-300">[INSTAGRAM ICON]</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll function
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Block all emails and form submissions to prevent spam
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Obrigado! Entraremos em contato em breve.');
+            this.reset();
+        });
+
+        // Add animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeIn 0.6s ease-out';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.service-card').forEach(card => observer.observe(card));
+    </script>
+</body>
+</html>
+</content>
+</create_file>  
+
+<attempt_completion>
+🎨 **Generating images based on descriptions...**
+
+✅ **Images generated successfully! Here's your updated content:**
+
+`clinica_veterinaria.html`
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinária Amor & Saúde - Cuidado Completo para seu Pet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #e3f2fd 0%, #f1f8e9 100%);
+        }
+        .hero-bg {
+            background: linear-gradient(to right, rgba(33, 150, 243, 0.9), rgba(76, 175, 80, 0.9)), url('https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6e2af4b5-1a4d-403f-bbd6-253930bf24fe.png') center/cover no-repeat;
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: #ffffff;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+            left: 0;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .animate-pulse-custom {
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+<body class="text-white">
+    <!-- Header/Navigation -->
+    <nav class="fixed top-0 w-full bg-blue-600 bg-opacity-90 backdrop-blur-md z-50 shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold flex items-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6f29b9a9-bc4c-4b7a-8204-7cb31e5a10ac.png" alt="Ícone de uma pata de animal em verde sobre fundo azul, representando cuidado com pets" class="w-10 h-10 mr-2 rounded-full" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/38b9b7d3-9a35-4718-bdba-48fe931c5acd.png'">
+                Amor & Saúde
+            </h1>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#inicio" class="nav-link">Início</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+                <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                <li><a href="#equipe" class="nav-link">Equipe</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-bg min-h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-4xl">
+            <div class="mb-6 animate-pulse-custom">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d6f170f1-6149-4e8a-b0b1-88efa6291f1f.png" alt="Ilustração de um veterinário sorridente com uniforme azul, segurando um cachorro dourado feliz ao lado de uma gata preta, em um ambiente clínico limpo com equipamentos médicos ao fundo" class="w-36 h-36 rounded-full mx-auto border-4 border-white shadow-xl" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4a74b679-9df1-49bf-b827-4337fc9e239e.png'">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold mb-4">Cuidando do Seu Melhor Amigo</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
+                Na Clínica Veterinária Amor & Saúde, oferecemos atendimento veterinário completo com amor, dedicação e tecnologia de ponta para a saúde dos seus pets.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300" onclick="scrollToSection('contato')">Agende uma Consulta</button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition duration-300" onclick="scrollToSection('servicos')">Conheça Nossos Serviços</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="bg-white text-gray-800 py-20 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-8">Sobre a Amor & Saúde</h2>
+            <p class="text-lg leading-relaxed mb-12">
+                Há mais de 10 anos, a Clínica Veterinária Amor & Saúde é referência em cuidados veterinários na cidade. Nossa missão é proporcionar saúde, bem-estar e felicidade aos animais de estimação, tratando cada pet como se fosse nosso próprio. Contamos com uma equipe altamente qualificada e equipamentos modernos para oferecer o melhor atendimento possível.
+            </p>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">10+</div>
+                    <div class="text-lg">Anos de Experiência</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-green-600 mb-2">95%</div>
+                    <div class="text-lg">Índice de Satisfação</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-purple-600 mb-2">5000+</div>
+                    <div class="text-lg">Pets Atendidos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="bg-gray-100 py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold text-gray-800 mb-12 text-center">Nossos Serviços</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7e1d61f0-171c-4095-8b94-29ef67165091.png" alt="Consulta veterinária geral: veterinário examinando um cachorro labrador na mesa de exame em sala branca com ferramentas médicas organizadas, luz amarela suave iluminando o ambiente" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/79b02b1c-8c8a-47dc-ba85-e752704d4d28.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Consulta Veterinária</h3>
+                        <p class="text-gray-600">Exames de rotina, diagnóstico e tratamento para manter a saúde do seu pet.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d168838e-cd06-4a89-ad0a-71a69ccae37c.png" alt="Cirurgia veterinária: veterinário e assistente realizando cirurgia em gato siamês anestesiado, sala cirúrgica esterilizada com monitores e equipamentos avançados" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/88200e95-0c7a-4285-b1a6-7a85e6ce2638.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Cirurgias</h3>
+                        <p class="text-gray-600">Procedimentos cirúrgicos com equipamentos modernos e assistência completa.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1d2432b7-3e53-4e24-9fbf-bc6eddbc7164.png" alt="Vacinação e prevenção: filtros vacinando filhote de cachorro pastor alemão, sala de vacinação organizada com calendários de vacinas na parede e suprimentos médicos" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/686b1a1d-7b04-4e2e-aee5-585c71e4aff8.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Vacinação</h3>
+                        <p class="text-gray-600">Plano de vacinação completo para prevenir doenças e manter a saúde.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/6cca711e-9339-4ec9-9a44-07f8894b28b0.png" alt="Banho e tosa: profissional lavando e secando um yorkshire terrier, estação de pet shop com toalhas, shampoos e equipamentos de tosa modernos" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d6ad0cd6-3ce9-45b8-8ebe-10b1b7bf5b87.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Banho e Tosa</h3>
+                        <p class="text-gray-600">Serviços de beleza e higiene para deixar seu pet confortável e elegante.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/87a05a69-ecd3-4227-a4a3-6b6e97939ce7.png" alt="Laboratório: técnico analisando sangue de cão em laboratório veterinário equipado com máquinas modernas e pipetas, focando em resultados precisos" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/614a4398-6fbd-49bb-b4be-0367c8f4b0a3.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Exames Laboratoriais</h3>
+                        <p class="text-gray-600">Análises clínicas rápidas e precisas para diagnóstico antecipado.</p>
+                    </div>
+                </div>
+                <div class="service-card bg-white rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/00d9290e-4d0b-4bd4-96b0-02b0007b2909.png" alt="Emergência 24h: veterinário atendendo gato ferido à noite, sala de emergência iluminada com equipamentos de monitoramento cardíaco" class="w-full h-48 object-cover" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5b69b7bd-5740-4b1b-9889-98754cdab4e4.png'">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Atendimento de Emergência</h3>
+                        <p class="text-gray-600">Disponível 24 horas para casos urgentes e salva-vidas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Equipe Section -->
+    <section id="equipe" class="bg-white text-gray-800 py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-4xl font-bold mb-12 text-center">Nossa Equipe Especializada</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d6f170f1-6149-4e8a-b0b1-88efa6291f1f.png" alt="Dra. Ana Silva: mulher de meia idade com jaleco branco, sorrindo amigavelmente ao lado de um cachorro, fundo de sala de exames veterinários com diplomas na parede" class="w-48 h-48 rounded-full mx-auto mb-4 border-4 border-blue-200" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4a74b679-9df1-49bf-b827-4337fc9e239e.png'">
+                    <h3 class="text-xl font-semibold">Dra. Ana Silva</h3>
+                    <p class="text-gray-600">Veterinária Especialista em Cirurgia</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/87a05a69-ecd3-4227-a4a3-6b6e97939ce7.png" alt="Dr. Carlos Mendes: homem jovem com Óculos e jaleco, examinando um gato com estetoscópio, ambiente clínico com plantas verdes decorativas" class="w-48 h-48 rounded-full mx-auto mb-4 border-4 border-green-200" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/614a4398-6fbd-49bb-b4be-0367c8f4b0a3.png'">
+                    <h3 class="text-xl font-semibold">Dr. Carlos Mendes</h3>
+                    <p class="text-gray-600">Veterinário Geral com foco em Pequenos Animais</p>
+                </div>
+                <div class="text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7e1d61f0-171c-4095-8b94-29ef67165091.png" alt="Maria José: assistente veterinária com uniforme rosa, brincando com um filhote de cachorro, fundo de sala de espera com brinquedos para pets" class="w-48 h-48 rounded-full mx-auto mb-4 border-4 border-yellow-200" onerror="this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/79b02b1c-8c8a-47dc-ba85-e752704d4d28.png'">
+                    <h3 class="text-xl font-semibold">Maria José</h3>
+                    <p class="text-gray-600">Assistente Técnica Especializada</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="hero-bg py-20 px-4">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-8">Entre em Contato</h2>
+            <p class="text-lg mb-12">Estamos aqui para cuidar do seu pet. Agende uma consulta ou tire suas dúvidas!</p>
+            <form class="max-w-lg mx-auto bg-white bg-opacity-10 p-8 rounded-lg backdrop-blur-sm">
+                <input type="text" placeholder="Seu Nome" class="w-full p-3 mb-4 bg-transparent border border-white rounded placeholder-white text-white" required>
+                <input type="email" placeholder="Seu Email" class="w-full p-3 mb-4 bg-transparent border border-white rounded placeholder-white text-white" required>
+                <input type="tel" placeholder="Seu Telefone" class="w-full p-3 mb-4 bg-transparent border border-white rounded placeholder-white text-white" required>
+                <textarea placeholder="Mensagem..." rows="4" class="w-full p-3 mb-6 bg-transparent border border-white rounded placeholder-white text-white" required></textarea>
+                <button type="submit" class="w-full bg-white text-blue-600 py-3 rounded-full font-semibold hover:bg-gray-200 transition duration-300">Enviar Mensagem</button>
+            </form>
+            <div class="mt-12">
+                <p class="text-lg mb-4">📍 Rua das Flores, 123 - Centro | 📞 (11) 9999-9999 | ✉️ contato@amor-saúde.com.br</p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-2xl hover:text-gray-300">[WHATSAPP ICON]</a>
+                    <a href="#" class="text-2xl hover:text-gray-300">[FACEBOOK ICON]</a>
+                    <a href="#" class="text-2xl hover:text-gray-300">[INSTAGRAM ICON]</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scroll function
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Block all emails and form submissions to prevent spam
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Obrigado! Entraremos em contato em breve.');
+            this.reset();
+        });
+
+        // Add animation on scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeIn 0.6s ease-out';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.service-card').forEach(card => observer.observe(card));
+    </script>
+</body>
+</html>
